@@ -16,8 +16,8 @@ This project demonstrates the implementation of FFT using OOP principles and hig
 
 1. Clone the repository:
    ```sh
-   git clone <repository-url>
-   cd moduleC-FFT
+   git clone git@github.com:Voronov/MicroPyFFT-Compare.git
+   cd MicroPyFFT-Compare
    ```
 
 2. (Add build or run instructions here, e.g., how to run main.py or compile C code.)
